@@ -20,66 +20,21 @@ NFTKastle is an NFT marketplace where users can mint their pictures as NFTs, lis
 
 - ERC-721 standard
 
-# ⚙ Requirements For Initial Setup
+# ⛓ Blockchain Protocol used
 
-- Install NodeJS, should work with any node version below 16.5.0
-- Install Hardhat, In your terminal, you can check to see if you have Hardhat by running Hardhat version. To install Hardhat `npm i -D hardhat`. Ideal to have hardhat version 5.4 to avoid dependency issues.
-
-# 🚀 Quick Start
-
-📄 Clone or fork NFTKastle:
-
-```
-https://github.com/paschal533/NFTKastle.git
-```
-
-💿 Install all dependencies:
-
-```
-$ cd NFTKastle
-$ npm install
-```
-
-🔐 Add the required environment variables.
-
-You can find all the required environment variables for the frontend in the `.env.local.Example` file
-
-```
-NEXT_PUBLIC_INFURA_IPFS_PROJECT_SECRET = // Infura IPFS Project secret
-NEXT_PUBLIC_INFURA_IPFS_PROJECT_ID =  // Infura IPFS Project ID
-
-```
-
-And the required environment variables for the smart-contract in the `.env.Example` file
-
-```
-PrivateKey =  // Metamask PrivateKey
-```
-
-After adding the environment variables, Rename the file from `.env.local.Example` to `.env.local`
+- ERC-721 standard
 
 # 🚴‍♂️ Run the App:
 
-```
-npm run dev
-```
+	## npm install
+	## npm run dev
 
-# 🛠 test the smart-contract:
+# Requirements:
 
-```
-npx hardhat test
-```
-
-- Note :- This app was deploy to Klaytn testnet (Baobab), so you need to connect your wallet to Klaytn testnet (Baobab) before you can Interact with the app.
-
-# Contract address
-
-```
-0x255D2839bc54710de6aACB01c711420132d17616
-```
-
-# ✔ Contract address verified on Klaytn testnet
-
-```
-https://baobab.scope.klaytn.com/account/0x255D2839bc54710de6aACB01c711420132d17616?tabId=internalTx
-```
+	## Node Version 16 | 18
+	
+	## OS
+	    Windows 10 | Mac OS
+        
+	## Browser
+	    Chrome | Edge
