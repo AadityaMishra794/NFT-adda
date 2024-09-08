@@ -30,20 +30,21 @@ const MINT_STAGES = [
   "Putting the token on the marketplace",
 ];
 
-const MintNft = () => {
-  const [imageURL, setImageURL] = useState("");
-  const { createPersonalNFT, connectWallet, currentAccount } =
-    useContext(NFTContext);
-  const [loading, setLoading] = useState(false);
-  const [mintStage, setMintStage] = useState(-1);
-  const [errorStage, setErrorStage] = useState(-1);
-  const [fileUrl, setFileUrl] = useState(null);
-  const [fetch, setFetch] = useState(true);
-  const [formInput, updateFormInput] = useState({
-    price: "",
-    name: "",
-    description: "",
-  });
+const MyNFTs = () => {
+  const { fetchMyNFTsOrCreatedNFTs, currentAccount } = useContext(NFTContext);
+  const [nfts, setNfts] = useState([]);
+  const [nftsCopy, setNftsCopy] = useState([]);
+  const [isLoading, setIsLoading] = useState(true);
+  const [activeSelect, setActiveSelect] = useState("Recently Added");
+
+  useEffect(() => {
+    fetchMyNFTsOrCreatedNFTs("fetchMyNFTs").then((items) => {
+      setNfts(items);
+      setNftsCopy(items);
+      setIsLoading(false);
+    });
+  }, []);
+
   const router = useRouter();
   const toast = useToast();
 
