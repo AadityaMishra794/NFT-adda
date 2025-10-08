@@ -3,6 +3,7 @@ import { useRouter } from "next/router";
 import { useTheme } from "next-themes";
 import Image from "next/image";
 import Link from "next/link";
+import {logoimage} from "../assets/logo02.png";
 
 import images from "../assets";
 import { NFTContext } from "../context/NFTContext";
@@ -197,14 +198,14 @@ const Navbar = () => {
             onClick={() => setActive("Explore NFTs")}
           >
             <Image
-              src={images.logo02}
+              src={logoimage}
               objectFit="contain"
               width={32}
               height={32}
               alt="logo"
             />
             <p className=" dark:text-white text-nft-black-1 font-semibold text-lg ml-1">
-              NFTKastle
+              NFT ADDA
             </p>
           </div>
         </Link>
